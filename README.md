@@ -20,7 +20,10 @@ The idea here is:
 
 
 g++ -o server server.cpp
+
 ./server &
+
 java TestClient.java &
+
 java Server.java &
 
