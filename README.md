@@ -17,3 +17,10 @@ The idea here is:
   -- simple "one line of text" (could be formatted... eg "10.2, 1443.2, no position, blah blah...")
   -- asynchronous, so no blocking, high performance
   -- robust to disconnect/re-connect with little "cleanup or other error handling"
+
+
+g++ -o server server.cpp
+./server &
+java TestClient.java &
+java Server.java &
+
